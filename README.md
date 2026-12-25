@@ -1,8 +1,8 @@
 <div align="center">
 
-# Linux: File Permissions Audit & Remediation
+# Linux: Fixing Shared Folder Permissions
 
-**Reviewing a shared project directory against an access policy and correcting only what needed correcting, completed as part of the Google Cybersecurity Professional Certificate**
+**Checking who can access a shared project folder, comparing it with the access policy and correcting only what needed correcting, completed as part of the Google Cybersecurity Professional Certificate**
 
 ![Linux](https://img.shields.io/badge/Linux-Bash-FCC624?style=for-the-badge&logo=linux&logoColor=white)
 ![Command](https://img.shields.io/badge/Command-chmod-1E90FF?style=for-the-badge&logo=gnubash&logoColor=white)
@@ -48,9 +48,9 @@ The commands are in [`commands.sh`](./commands.sh).
 - **A typo silently did nothing.** A misspelled filename returned `No such file or directory`. Without reading the output I would have recorded it as done.
 - **Four commands should have been one.** `=` sets a known state; `+` and `-` only adjust what is already there.
 
-## Why This Sits in a GRC Portfolio
+## How This Relates to IT Support
 
-Least privilege is a control before it is a command. This is the same work as an access review: establish who is authorised, compare it against what is granted, correct the difference in both directions, and verify afterwards.
+Folder access is a common request, and the steps are the same on any system: confirm who is authorised, compare that with what they actually have, fix the difference in both directions, then check it worked.
 
 ---
 
